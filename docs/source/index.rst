@@ -15,7 +15,7 @@ other information that should be provided before the tool is installed.
    :target: https://github.com/vroncevic/gen_mqtt_service/actions/workflows/gen_mqtt_service_python_checker.yml
 
 .. |gen_mqtt_service python package| image:: https://github.com/vroncevic/gen_mqtt_service/actions/workflows/gen_mqtt_service_package_checker.yml/badge.svg
-   :target: https://github.com/vroncevic/gen_mqtt_service/actions/workflows/gen_mqtt_service_package.yml
+   :target: https://github.com/vroncevic/gen_mqtt_service/actions/workflows/gen_mqtt_service_package_checker.yml
 
 .. |github issues| image:: https://img.shields.io/github/issues/vroncevic/gen_mqtt_service.svg
    :target: https://github.com/vroncevic/gen_mqtt_service/issues
@@ -60,10 +60,8 @@ To install **gen_mqtt_service** type the following
     cd gen_mqtt_service-x.y.z/
     # python3
     wget https://bootstrap.pypa.io/get-pip.py
-    python3 get-pip.py 
-    python3 -m pip install --upgrade setuptools
-    python3 -m pip install --upgrade pip
-    python3 -m pip install --upgrade build
+    python3 get-pip.py
+    python3 -m pip install --upgrade pip setuptools packaging build
     pip3 install -r requirements.txt
     python3 -m build --no-isolation --wheel
     pip3 install ./dist/gen_mqtt_service-*-py3-none-any.whl
@@ -234,7 +232,7 @@ More documentation and info at
 .. |license apache 2.0| image:: https://img.shields.io/badge/License-Apache%202.0-blue.svg
    :target: https://opensource.org/licenses/Apache-2.0
 
-Copyright (C) 2025 - 2026 by `vroncevic.github.io/gen_mqtt_service <https://vroncevic.github.io/gen_mqtt_service>`_
+Copyright (C) 2025 - 2027 by `vroncevic.github.io/gen_mqtt_service <https://vroncevic.github.io/gen_mqtt_service>`_
 
 **gen_mqtt_service** is free software; you can redistribute it and/or modify
 it under the same terms as Python itself, either Python version 3.x or,

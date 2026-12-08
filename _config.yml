@@ -1,2 +1,5 @@
 theme: jekyll-theme-midnight
 safe: true
+markdown: kramdown
+kramdown:
+  parse_block_html: true

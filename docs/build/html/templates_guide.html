@@ -5,17 +5,17 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Templates Architecture &amp; Usage Guide &#8212; gen_mqtt_service https://github.com/vroncevic/gen_mqtt_service/releases documentation</title>
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=fa44fd50" />
+    <title>Templates Architecture &amp; Usage Guide &#8212; gen_mqtt_service 1.1.7 documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="_static/classic.css?v=514cf933" />
     
-    <script src="_static/documentation_options.js?v=54eb0701"></script>
+    <script src="_static/documentation_options.js?v=370aedac"></script>
     <script src="_static/doctools.js?v=888ff710"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="prev" title="main module" href="main.html" /> 
+    <link rel="prev" title="gen_mqtt_service.engine module" href="gen_mqtt_service.engine.html" /> 
   </head><body>
     <div class="related" role="navigation" aria-label="related navigation">
       <h3>Navigation</h3>
@@ -27,9 +27,9 @@
           <a href="py-modindex.html" title="Python Module Index"
              >modules</a> |</li>
         <li class="right" >
-          <a href="main.html" title="main module"
+          <a href="gen_mqtt_service.engine.html" title="gen_mqtt_service.engine module"
              accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">gen_mqtt_service https://github.com/vroncevic/gen_mqtt_service/releases documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">gen_mqtt_service 1.1.7 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Templates Architecture &amp; Usage Guide</a></li> 
       </ul>
     </div>  
@@ -297,19 +297,19 @@ bash<span class="w"> </span>run_publisher.sh
 <ol class="arabic simple" start="3">
 <li><p>Use it directly in your application code:</p></li>
 </ol>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">my_app.telemetry.common.mqtt_bundle</span> <span class="kn">import</span> <span class="n">MqttBundle</span>
-<span class="kn">from</span> <span class="nn">my_app.telemetry.publisher.mqtt_publisher_factory</span> <span class="kn">import</span> <span class="n">MqttPublisherFactory</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">my_app.telemetry.common.mqtt_bundle</span><span class="w"> </span><span class="kn">import</span> <span class="n">MqttBundle</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">my_app.telemetry.publisher.mqtt_publisher_factory</span><span class="w"> </span><span class="kn">import</span> <span class="n">MqttPublisherFactory</span>
 
 <span class="n">bundle</span> <span class="o">=</span> <span class="n">MqttBundle</span><span class="p">(</span>
-    <span class="n">host</span><span class="o">=</span><span class="s2">&quot;mqtt.internal.net&quot;</span><span class="p">,</span>
+    <span class="n">host</span><span class="o">=</span><span class="s2">"mqtt.internal.net"</span><span class="p">,</span>
     <span class="n">port</span><span class="o">=</span><span class="mi">1883</span><span class="p">,</span>
     <span class="n">keepalive</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span>
-    <span class="n">username</span><span class="o">=</span><span class="s2">&quot;sensor_user&quot;</span><span class="p">,</span>
-    <span class="n">password</span><span class="o">=</span><span class="s2">&quot;secret_password&quot;</span>
+    <span class="n">username</span><span class="o">=</span><span class="s2">"sensor_user"</span><span class="p">,</span>
+    <span class="n">password</span><span class="o">=</span><span class="s2">"secret_password"</span>
 <span class="p">)</span>
 
 <span class="n">publisher</span> <span class="o">=</span> <span class="n">MqttPublisherFactory</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">bundle</span><span class="p">)</span>
-<span class="n">publisher</span><span class="o">.</span><span class="n">publish</span><span class="p">(</span><span class="n">topic</span><span class="o">=</span><span class="s2">&quot;sensors/temperature&quot;</span><span class="p">,</span> <span class="n">payload</span><span class="o">=</span><span class="s2">&quot;21.5&quot;</span><span class="p">,</span> <span class="n">qos</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">publisher</span><span class="o">.</span><span class="n">publish</span><span class="p">(</span><span class="n">topic</span><span class="o">=</span><span class="s2">"sensors/temperature"</span><span class="p">,</span> <span class="n">payload</span><span class="o">=</span><span class="s2">"21.5"</span><span class="p">,</span> <span class="n">qos</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 <span class="n">publisher</span><span class="o">.</span><span class="n">disconnect</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -380,8 +380,8 @@ bash<span class="w"> </span>run_publisher.sh
   </div>
   <div>
     <h4>Previous topic</h4>
-    <p class="topless"><a href="main.html"
-                          title="previous chapter">main module</a></p>
+    <p class="topless"><a href="gen_mqtt_service.engine.html"
+                          title="previous chapter">gen_mqtt_service.engine module</a></p>
   </div>
   <div role="note" aria-label="source link">
     <h3>This Page</h3>
@@ -414,14 +414,14 @@ bash<span class="w"> </span>run_publisher.sh
           <a href="py-modindex.html" title="Python Module Index"
              >modules</a> |</li>
         <li class="right" >
-          <a href="main.html" title="main module"
+          <a href="gen_mqtt_service.engine.html" title="gen_mqtt_service.engine module"
              >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">gen_mqtt_service https://github.com/vroncevic/gen_mqtt_service/releases documentation</a> &#187;</li>
+        <li class="nav-item nav-item-0"><a href="index.html">gen_mqtt_service 1.1.7 documentation</a> &#187;</li>
         <li class="nav-item nav-item-this"><a href="">Templates Architecture &amp; Usage Guide</a></li> 
       </ul>
     </div>
     <div class="footer" role="contentinfo">
-    &#169; Copyright 2026, Vladimir Roncevic &lt;elektron.ronca@gmail.com&gt;.
+    &#169; Copyright 2027, Vladimir Roncevic &lt;elektron.ronca@gmail.com&gt;.
       Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 7.2.6.
     </div>
   </body>
